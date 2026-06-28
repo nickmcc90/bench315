@@ -1,0 +1,24 @@
+I am creating a web app to help motivate me even more to work out!! For some reason
+I am motivated by documenting things that I do. I like the history behind the actions
+I'm taking, and seeing all my efforts towards a goal would feel amazing.
+
+My process for this app:
+
+1. Create a new folder in your computer.
+2. Go to vscode and open this new folder.
+3. Open a terminal inside VScode.
+4. Type 'Sudo npx create-next-app@latest bench315'
+5. Choose to customize your settings
+6. No to typescript
+7. Choose ESlint
+8. Yes to react complier
+9. Yes to tailwind CSS
+10. No code being in src/ directory
+11. Yes to using App router 
+12. No to customizing the import alias @/*
+13. Yes to include AGENTS.md to guide coding agents
+14. Allow the app to load up.
+15. Now I'm going to git init. Let's see if I have tutorial notes from before on how to do this.
+
+GIT init
+1. I found the notes to do this in my 'hobbing broach folder'
